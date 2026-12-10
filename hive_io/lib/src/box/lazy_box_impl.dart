@@ -1,6 +1,3 @@
-// ignore_for_file: invalid_use_of_protected_member
-// ignore_for_file: invalid_use_of_visible_for_testing_member
-
 import 'package:hive_io/hive_io.dart';
 import 'package:hive_io/src/binary/frame.dart';
 import 'package:hive_io/src/box/box_base_impl.dart';
