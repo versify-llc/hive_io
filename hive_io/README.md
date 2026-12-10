@@ -28,7 +28,7 @@ Add the `hive_io` packages to your `pubspec.yaml`
 
 ```yaml
 dependencies:
-  hive_io: ^3.4.0
+  hive_io: ^3.5.0
   hive_flutter_io: ^3.4.0
 
 dev_dependencies:

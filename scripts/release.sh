@@ -141,7 +141,7 @@ bump_dependency_constraint() {
 # publish_package <pkg> <version>
 publish_package() {
   local pkg="$1" version="$2" tool
-  tool="dart $pkg"
+  tool="dart"
 
   step "Publishing $pkg $version with \`$tool pub publish\`"
 
