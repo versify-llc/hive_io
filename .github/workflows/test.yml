@@ -8,7 +8,7 @@ jobs:
     strategy:
       matrix:
         test-platform: [vm]
-        dart-channel: ["3.12.0"]
+        dart-channel: [stable]
     steps:
       - uses: actions/checkout@v4
       - uses: dart-lang/setup-dart@v1
@@ -46,7 +46,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        dart-channel: ["3.12.0"]
+        dart-channel: [stable]
     steps:
       - uses: actions/checkout@v4
       - uses: dart-lang/setup-dart@v1
