@@ -1,3 +1,7 @@
+### 3.5.0
+
+- Upgrade packages for flutter 3.50, dart 3.14
+
 ### 3.4.0
 
 - Upgrade packages for flutter 3.47, dart 3.13

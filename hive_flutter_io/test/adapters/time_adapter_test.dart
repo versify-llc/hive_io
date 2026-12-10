@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart' show TimeOfDay;
 import 'package:hive_flutter_io/adapters.dart';
+import 'package:material_ui/material_ui.dart' show TimeOfDay;
 import 'package:mockito/mockito.dart';
 import 'package:test/test.dart';
 

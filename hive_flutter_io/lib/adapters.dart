@@ -1,8 +1,8 @@
 library;
 
-import 'package:flutter/material.dart' show Color, TimeOfDay;
 import 'package:hive_io/hive_io.dart'
     show BinaryReader, BinaryWriter, TypeAdapter;
+import 'package:material_ui/material_ui.dart' show Color, TimeOfDay;
 
 export 'hive_flutter_io.dart';
 
